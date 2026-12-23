@@ -25,6 +25,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-krl?platform=mobile&channel=nightly
     spellerPath: krl.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-krl
+    proofingTag: krl
   primary:
     layers:
       default: |
@@ -49,6 +52,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-olo?platform=mobile
     spellerPath: olo.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-krl
+    proofingTag: krl
   primary:
     layers:
       default: |
